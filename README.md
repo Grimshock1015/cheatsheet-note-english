@@ -9,9 +9,10 @@ Turn course material into English-only study notes. The skill keeps the original
 
 ## Use in Codex
 
-1. Extract the `cheatsheet-note` folder from [the English ZIP](cheatsheet-note-english.zip) into `~/.codex/skills/`. For a source install, copy [the skill directory](skills/cheatsheet_note) to `~/.codex/skills/cheatsheet-note` and include the [license](LICENSE).
-2. Check that `~/.codex/skills/cheatsheet-note/SKILL.md` exists.
-3. Open a new Codex chat, attach the course material and use one of these prompts.
+1. On GitHub, select **Code → Download ZIP** and extract the archive.
+2. Inside the extracted repository, copy [`skills/cheatsheet_note`](skills/cheatsheet_note) into `~/.codex/skills/`. Rename the copied folder to `cheatsheet-note` and copy the [license](LICENSE) into it.
+3. Check that `~/.codex/skills/cheatsheet-note/SKILL.md` exists.
+4. Open a new Codex chat, attach the course material and use one of these prompts.
 
 ```text
 $cheatsheet-note Make concise English Q&A notes from these lecture slides.
