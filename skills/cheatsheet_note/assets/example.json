@@ -1,0 +1,66 @@
+{
+  "title": "Describing a Data Set",
+  "sections": [
+    {
+      "heading": "Center",
+      "items": [
+        {
+          "question": "How do you calculate the arithmetic mean, and how do extreme values affect it?",
+          "answer": "[Calculation] The [[arithmetic mean]] is the sum of the observations divided by their count. For 2, 3, 4 and 7 minutes, the mean is [[F:calc1]] minutes. [Outliers] A single large observation can move the mean substantially because each value enters the sum.",
+          "priority": "high"
+        },
+        {
+          "question": "How do you find the median for odd and even numbers of observations?",
+          "answer": "[Ordering] The [[median]] is the central value after the observations are sorted. [Even count] For an even count, average the two middle values. The ordered times 2, 3, 4 and 7 minutes have a median of 3.5 minutes.",
+          "priority": "high"
+        },
+        {
+          "question": "When should you use a weighted mean, and what goes in the denominator?",
+          "answer": "[When to use it] Use a [[weighted mean]] when observations represent different counts or have specified relative weights. [Denominator] Divide the sum of the weighted values by the sum of the weights. The weights need not add up to one.",
+          "priority": "high"
+        },
+        {
+          "question": "What kinds of data can a mode describe, and how do you report ties?",
+          "answer": "[Definition] A [[mode]] is a value with the greatest frequency. It works for category labels such as colors as well as for numerical data. [Ties] Report tied modes when several values share the highest count.",
+          "priority": "secondary"
+        }
+      ]
+    },
+    {
+      "heading": "Spread and scale",
+      "items": [
+        {
+          "question": "How do you calculate the range, and what does it leave out?",
+          "answer": "[Calculation] The [[range]] is the maximum minus the minimum. The range of 2, 3, 4 and 7 minutes is 5 minutes. [Limitation] Only the endpoints enter the calculation, so different distributions can share one range.",
+          "priority": "high"
+        },
+        {
+          "question": "How do you calculate sample variance, and why square the deviations?",
+          "answer": "[Steps] For [[sample variance]], subtract the sample mean from each observation, square the deviations, add them and divide by [[F:calc3]] for n greater than one. [Squaring] Squaring prevents positive and negative deviations from cancelling and gives larger deviations more weight.",
+          "priority": "high"
+        },
+        {
+          "question": "How do you find standard deviation from variance, and what are its units?",
+          "answer": "[Calculation] The [[standard deviation]] is the nonnegative square root of the variance. [Units] A variance measured in squared minutes gives a standard deviation in minutes, the original measurement unit.",
+          "priority": "high"
+        },
+        {
+          "question": "What do the sign and size of a z score tell you, and when is it undefined?",
+          "answer": "[Meaning] A [[z score]] expresses the signed distance from the mean in standard deviation units. A value with [[F:calc2]] lies two standard deviations below the mean. [Condition] The standard deviation used in the denominator must be positive.",
+          "priority": "secondary"
+        }
+      ]
+    }
+  ],
+  "formulas": {
+    "calc1": {
+      "latex": "\\frac{16}{4}=4"
+    },
+    "calc2": {
+      "latex": "z=-2"
+    },
+    "calc3": {
+      "latex": "n-1"
+    }
+  }
+}

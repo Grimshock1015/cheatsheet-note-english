@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cheatsheet Note (English)"
+  short_description: "English lecture notes and double-sided A4 exam sheets"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $cheatsheet-note to turn these course materials into concise English-only study notes or a double-sided A4 cheat sheet."
+policy:
+  allow_implicit_invocation: true
